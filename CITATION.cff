@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this precovery astrometry or verification code, please cite this release."
+type: dataset
+title: "2025 OK742: 4-Opposition, 8.29-Year Archival DECam Precovery Locking a Detached q = 51.48 AU Trans-Neptunian Orbit"
+authors:
+  - family-names: "Jiménez Alba"
+    given-names: "David"
+    alias: "noemascope"
+date-released: "2026-12-11"
+version: "1.0.0"
+repository-code: "https://github.com/Belzedar94/tno-2025-ok742-decam-precovery"
+keywords:
+  - "2025 OK742"
+  - "Detached Trans-Neptunian Object"
+  - "DECam"
+  - "Rubin Observatory"
+  - "Precovery"
+license: "MIT"

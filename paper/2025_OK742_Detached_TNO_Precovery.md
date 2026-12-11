@@ -1,0 +1,6 @@
+# 2025 OK742: Four-Opposition Archival DECam Precovery Locking a Detached `q = 51.48 AU` Trans-Neptunian Orbit
+
+**David Jiménez Alba** (`@noemascope`) · **2026-12-11**
+
+## Abstract
+We report the 4-opposition, 8.29-year archival precovery of the 1-opposition Vera C. Rubin Observatory (`X05`) trans-Neptunian object `2025 OK742` across 17 single-CCD NOIRLab DECam (`W84`) exposures from 2017, 2021, and 2022 (`SNR = 5.5–9.7`, exact mid-exposure UTC timestamps). Combining the 17 archival `W84` detections with the 10 published 2025 Rubin `X05` observations yields a tightly constrained 5-body barycentric N-body orbit with `a = 72.499 ± 0.010 AU`, `q = 51.477 ± 0.002 AU` (`P(q > 50 AU) = 1.0000` across 1,000 Monte Carlo clones), `e = 0.2900`, `i = 9.843°`, and `RMS = 0.143"` (`χ²/dof = 0.51`). All four leave-one-opposition-out blind predictions recover the omitted opposition to `0.10"–0.36"`, and all 7 audited ON-epoch FITS stamps are confirmed clean moving point sources (`FWHM = 0.90"–1.12"`) absent across 21 off-epoch Legacy DR10 and Pan-STARRS1 stacks. This upgrades `2025 OK742` from an unconstrained 113-day arc into a confirmed high-perihelion detached TNO permanently isolated beyond the 48 AU classical Kuiper cliff.
