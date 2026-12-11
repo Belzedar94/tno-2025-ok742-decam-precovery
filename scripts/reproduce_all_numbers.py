@@ -33,8 +33,8 @@ def main() -> None:
     print(f"Observations      : {len(ast)} total ({len(w84)} archival DECam W84 + {len(x05)} Rubin X05)")
     print(f"Oppositions / Arc : {opps} ({arc_yr:.3f} yr)")
     print(f"Barycentric orbit : a = {el['a']:.3f} AU | q = {el['q']:.3f} AU | e = {el['e']:.5f} | i = {el['inc']:.3f} deg")
-    print(f"Fit RMS / max     : {cand['nbody_rms_arcsec']:.3f}" / {cand['nbody_max_resid_arcsec']:.3f}" (table quad-mean {rms:.3f}")")
-    print("LOOO blind errors : " + ", ".join(f"{k}: {v['med_blind_err_as']:.3f}"" for k, v in cand["looo_blind_validation"].items()))
+    print(f"Fit RMS / max     : {cand['nbody_rms_arcsec']:.3f} arcsec / {cand['nbody_max_resid_arcsec']:.3f} arcsec (table quad-mean {rms:.3f} arcsec)")
+    print("LOOO blind errors : " + ", ".join(f"{k}: {v['med_blind_err_as']:.3f} arcsec" for k, v in cand["looo_blind_validation"].items()))
     print("MPC ADES W84 rows : 17/17 verified")
     print("ALL CHECKS PASSED.")
 
