@@ -8,6 +8,7 @@ authors:
     alias: "noemascope"
 date-released: "2026-12-11"
 version: "1.0.0"
+doi: "10.5281/zenodo.25092393"
 repository-code: "https://github.com/Belzedar94/tno-2025-ok742-decam-precovery"
 keywords:
   - "2025 OK742"
